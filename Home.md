@@ -5,7 +5,7 @@
 
 ![pic](http://www.digitaltradingsoftware.com/wp-content/uploads/2018/06/screenshot-directoryinstall.png)
 
-4.	Copy the **Manager-ID** shown. Register the Manager-ID on the [website](http://www.digitaltradingsoftware.com), follow the instructions. 
+4.	Copy the **Manager-ID** shown. Register the Manager-ID on the [website](http://www.digitaltradingsoftware.com). 
 
  ![pic](http://www.digitaltradingsoftware.com/wp-content/uploads/2018/06/screenshot-managerid.png)
 
@@ -16,6 +16,9 @@
 ![pic](http://www.digitaltradingsoftware.com/wp-content/uploads/2018/06/screenshot-userfile.png)
 
 **Configure your user.json file:**
+* “uploadSettings”: Do not change this. But if you do not want to enter your ProfitTrailer key you can turn off 
+upload- _“uploadSettings”: “false”_ It will not save to your ProfitTrailer but can still save to Feeder.
+
 * "manager_id": Do not change this. It comes with the file.
 
 * "uploadAddress": enter your ProfitTrailer web browser address.  
@@ -23,8 +26,6 @@
 * "product_id": Paste your product-id from your activation email.
 
 * "PTrailerID": Enter your _ProfitTrailer key_. This is needed to upload settings to your ProfitTrailer.
-
-* “uploadSettings”: Do not change this. But if you do not want to enter your ProfitTrailer key you can turn off upload- “uploadSettings”: “false”_ However Pilot will not save to your ProfitTrailer.
 
 * "FeederFilesPath": enter the location of your **PT Feeder path**. Where your **Feeder appsettings.json** is located.
 * "port": Do not change this. Unless you bought the online version.
