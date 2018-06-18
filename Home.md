@@ -27,7 +27,7 @@ upload- _“uploadSettings”: “false”_ It will not save to your ProfitTrail
 
 * "PTrailerID": Enter your _ProfitTrailer key_. This is needed to upload settings to your ProfitTrailer.
 
-* "FeederFilesPath": enter the location of your **PT Feeder path**. Where your **Feeder appsettings.json** is located.
+* "FeederFilesPath": enter the location path of your **Feeder appsettings.json**. It is your Feeder\config folder.
 * "port": Do not change this. Unless you bought the online version.
 
 
