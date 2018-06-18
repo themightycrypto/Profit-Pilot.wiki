@@ -14,20 +14,19 @@
 6.	Open the **User.json** file using notepad++. Paste your **Product-ID** in the “user.json” file.
 
 ![pic](http://www.digitaltradingsoftware.com/wp-content/uploads/2018/06/screenshot-userfile.png)
+* "manager_id": Do not change this. It comes with the file.
 
-     - "manager_id": Do not change this. It comes with the file.
+* "uploadAddress": enter your ProfitTrailer web browser address. Do not change 
 
-     - "uploadAddress": enter your ProfitTrailer web browser address. Do not change 
+* "product_id": Paste your product-id, from step 6 above. (command window)
 
-     - "product_id": get this from step 6 above. (command window)
+* "PTrailerID": Enter your _ProfitTrailer key_. This is needed to upload settings to your ProfitTrailer.
 
-     - "PTrailerID": Enter your _ProfitTrailer key_. This is needed to upload to ProfitTrailer.
+* “uploadSettings”: Do not change this. But if you do not want to enter your ProfitTrailer key you can turn off upload- “uploadSettings”: “false”_ However it will not save to your ProfitTrailer.
 
-     - “uploadSettings”: Do not change this. But if you do not want to enter your ProfitTrailer key you can turn off upload- “uploadSettings”: “false”_ However it will not save to your ProfitTrailer.
+* "FeederFilesPath": enter the location of your **PT Feeder path**. Where your **Feeder appsettings.json** is located.
 
-     - "FeederFilesPath": enter the location of your **PT Feeder path**. Where your **Feeder appsettings.json** is located.
 
- 
-10. **Run ProfitPilot!**
+**Run ProfitPilot!**
 You are now ready to run it. Click on the file _Start-Pilot.bat_
 
