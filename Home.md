@@ -18,13 +18,13 @@
 **Configure your user.json file:**
 * "manager_id": Do not change this. It comes with the file.
 
-* "uploadAddress": enter your ProfitTrailer web browser address. Do not change 
+* "uploadAddress": enter your ProfitTrailer web browser address.  
 
-* "product_id": Paste your product-id, from step 6 above. (command window)
+* "product_id": Paste your product-id from your activation email.
 
 * "PTrailerID": Enter your _ProfitTrailer key_. This is needed to upload settings to your ProfitTrailer.
 
-* “uploadSettings”: Do not change this. But if you do not want to enter your ProfitTrailer key you can turn off upload- “uploadSettings”: “false”_ However it will not save to your ProfitTrailer.
+* “uploadSettings”: Do not change this. But if you do not want to enter your ProfitTrailer key you can turn off upload- “uploadSettings”: “false”_ However Pilot will not save to your ProfitTrailer.
 
 * "FeederFilesPath": enter the location of your **PT Feeder path**. Where your **Feeder appsettings.json** is located.
 * "port": Do not change this. Unless you bought the online version.
