@@ -1,11 +1,11 @@
 ## How to Install your ProfitPilot
-1.	First buy ProfitPilot [here](www.digitaltradingsoftware.com).
+1.	First buy ProfitPilot [here](http://www.digitaltradingsoftware.com).
 2.	Create a new folder on your disk and download the files.
 3.	Run the file “Start-Pilot”. You can click on it (or run it in a ‘command’ window).
 
 ![pic](http://www.digitaltradingsoftware.com/wp-content/uploads/2018/06/screenshot-directoryinstall.png)
 
-4.	Copy the **Manager-ID** shown. Register the Manager-ID on the [website](www.digitaltradingsoftware.com), follow the instructions. 
+4.	Copy the **Manager-ID** shown. Register the Manager-ID on the [website](http://www.digitaltradingsoftware.com), follow the instructions. 
 
  ![pic](http://www.digitaltradingsoftware.com/wp-content/uploads/2018/06/screenshot-managerid.png)
 
