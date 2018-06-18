@@ -1,21 +1,33 @@
-How to Install your ProfitPilot
-1.	First buy ProfitPilot here: digitaltradingsoftware.com/profitpilot
+## How to Install your ProfitPilot
+1.	First buy ProfitPilot [here](www.digitaltradingsoftware.com).
 2.	Create a new folder on your disk and download the files.
 3.	Run the file “Start-Pilot”. You can click on it (or run it in a ‘command’ window).
- ![](installimages/screenshot-directoryinstall.png)
 
-4.	Copy the Manager-ID shown. Register the Manager-ID on the website, follow the instructions. 
+![pic](http://www.digitaltradingsoftware.com/wp-content/uploads/2018/06/screenshot-directoryinstall.png)
+
+4.	Copy the **Manager-ID** shown. Register the Manager-ID on the [website](www.digitaltradingsoftware.com), follow the instructions. 
+
+ ![pic](http://www.digitaltradingsoftware.com/wp-content/uploads/2018/06/screenshot-managerid.png)
+
+5.	You will be activated and receive an **email** with your **Product-ID**. This is your activation key.
+
+6.	Open the **User.json** file using notepad++. Paste your **Product-ID** in the “user.json” file.
+
+![pic](http://www.digitaltradingsoftware.com/wp-content/uploads/2018/06/screenshot-userfile.png)
+
+     - "manager_id": Do not change this. It comes with the file.
+
+     - "uploadAddress": enter your ProfitTrailer web browser address. Do not change 
+
+     - "product_id": get this from step 6 above. (command window)
+
+     - "PTrailerID": Enter your _ProfitTrailer key_. This is needed to upload to ProfitTrailer.
+
+     - “uploadSettings”: Do not change this. But if you do not want to enter your ProfitTrailer key you can turn off upload- “uploadSettings”: “false”_ However it will not save to your ProfitTrailer.
+
+     - "FeederFilesPath": enter the location of your **PT Feeder path**. Where your **Feeder appsettings.json** is located.
+
  
-5.	You will be activated and receive an email with your Product-ID. This is your activation key.
-6.	Paste your Product-ID in the “user.json” file.
-
-Setting up your “User.json” file:
-•	Open the “User.json” file using notepad++. Paste your Product-ID. 
-•	Enter the location of your PT Feeder path, where you installed it.
-•	Enter your ProfitTrailer key. This is needed to upload to ProfitTrailer.
-•	If you don’t want to enter your ProfitTrailer key you can turn off upload by setting “uploadSettings”: “false”
- 
-Run ProfitPilot!
-You are now ready to run it. Click on the file “Start-Pilot.bat”
-
+10. **Run ProfitPilot!**
+You are now ready to run it. Click on the file _Start-Pilot.bat_
 
