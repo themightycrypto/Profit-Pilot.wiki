@@ -34,4 +34,6 @@ upload- _“uploadSettings”: “false”_ It will not save to your ProfitTrail
 
 **Run ProfitPilot!**
 You are now ready to run it. Click on the file _Start-Pilot.bat_
-
+```diff
++ Please Note: You cannot run Pilot remotely for security reasons
+```diff
