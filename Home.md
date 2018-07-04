@@ -29,11 +29,12 @@ upload- _“uploadSettings”: “false”_ It will not save to your ProfitTrail
 
 * "FeederFilesPath": enter the location path of your **Feeder appsettings.json**. It is your Feeder\config folder. Skip this if you don't have Feeder installed.
 
-* "port": Do not change this. Unless you bought the online version.
+* "port": Do not change this. You cannot run more than one copy on the same computer yet.
 
 
 **Run ProfitPilot!**
 You are now ready to run it. Click on the file _Start-Pilot.bat_
 ```diff
-+ Please Note: You cannot run Pilot remotely on a different pc from ProfitTrailer for security reasons
++ Please Note: 
+You cannot run Pilot remotely on a different pc from ProfitTrailer for security reasons
 ```
