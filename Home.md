@@ -1,11 +1,15 @@
-## How to Install your ProfitPilot
-1.	First buy ProfitPilot [here](http://www.digitaltradingsoftware.com).
+## How to Install your PT Co-Pilot
+1.	First buy Co-Pilot [here](http://www.digitaltradingsoftware.com).
 2.	Create a new folder on your disk and download the files.
-3.	Run the file “Start-Pilot”. You can click on it (or run it in a ‘command’ window).
+3.	Run the file “Start-Pilot”. (Similar to running PT)<br />
+_Windows:_ You can click on it or type it in your Command window.<br />
+_Linux  :_ You can not click it, so open it and copy the commands inside. Then paste or type it in your terminal.<br />
+_Mac    :_ You can not click it, so open it and copy the commands inside. Then paste or type it in your terminal.<br />
 
 ![pic](http://www.digitaltradingsoftware.com/wp-content/uploads/2018/06/screenshot-directoryinstall.png)
 
-4.	Copy the **Manager-ID** shown. Register the Manager-ID on the [website](http://www.digitaltradingsoftware.com). 
+4.	Copy the **Manager-ID** shown. Get it from your command terminal or copy it from user.json<br />
+Register the Manager-ID on the [website](http://www.digitaltradingsoftware.com). 
 
  ![pic](http://www.digitaltradingsoftware.com/wp-content/uploads/2018/06/screenshot-managerid.png)
 
@@ -32,9 +36,9 @@ upload- _“uploadSettings”: “false”_ It will not save to your ProfitTrail
 * "port": Do not change this. You cannot run more than one copy on the same computer yet.
 
 
-**Run ProfitPilot!**
-You are now ready to run it. Click on the file _Start-Pilot.bat_
+**Run Co-Pilot!**
+You are now ready to run it. Run the file _Start-Pilot_
 ```diff
 + Please Note: 
-You cannot run Pilot remotely on a different pc from ProfitTrailer for security reasons
+You cannot run Co-Pilot remotely on a different computer from ProfitTrailer for security reasons.
 ```
