@@ -1,10 +1,10 @@
 ## How to Install your PT Co-Pilot
 1.	First buy Co-Pilot [here](http://www.digitaltradingsoftware.com).
 2.	Create a new folder on your disk and download the files.
-3.	Run the file “Start-Pilot”. (Similar to running PT)<br />
+3.	Make sure your ProfitTrailer is running. Run the file “Start-Pilot”. (Similar to running PT)<br />
 _Windows:_ You can click on it or type it in your Command window.<br />
-_Linux  :_ You can not click it, so open it and copy the commands inside. Then paste or type it in your terminal.<br />
-_Mac    :_ You can not click it, so open it and copy the commands inside. Then paste or type it in your terminal.<br />
+_Linux  :_ You can't click it, so open it and copy the commands inside. Then paste or type it in your terminal.<br />
+_Mac    :_ You can't click it, so open it and copy the commands inside. Then paste or type it in your terminal.<br />
 
 ![pic](http://www.digitaltradingsoftware.com/wp-content/uploads/2018/06/screenshot-directoryinstall.png)
 
