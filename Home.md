@@ -37,7 +37,7 @@ upload- _“uploadSettings”: “false”_ It will not save to your ProfitTrail
 
 
 **Run Co-Pilot!**
-You are now ready to run it. Run the file _Start-Pilot_
+You are now ready to run it. Run the file _Start-Pilot_ as in step 3.
 ```diff
 + Please Note: 
 You cannot run Co-Pilot remotely on a different computer from ProfitTrailer for security reasons.
