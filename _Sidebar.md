@@ -1,1 +1,1 @@
-Install
+[Install Instructions](https://github.com/themightycrypto/Profit-Pilot/wiki)
