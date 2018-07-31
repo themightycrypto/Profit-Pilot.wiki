@@ -20,7 +20,7 @@ STOP, Sell Only Mode:  ETH_sellonly_mode_enabled = true<br />
 <br />
 <br />
 ### Trailer Buttons -Left Side
-<img src="">
+<img src="http://www.digitaltradingsoftware.com/wp-content/uploads/2018/07/image-trailer-panel.png" width="300">
 <br />
 New symbol-
 <strong>Add:</strong> Adds a new coin(symbol) that you want to customize. Coins already in your PT settings are automatically added.<br />
