@@ -33,4 +33,4 @@ Copy form Defaults-<br />
 ### Settings Transfers:<br />
 <strong>Transfer from Trailer button:</strong> This will transfer and format your PT settings to Feeder automatically, into the Common and Defaults sections of Feeder. <br />
 <br />
-<img src="http://www.digitaltradingsoftware.com/wp-content/uploads/2018/07/image-feeder-panel.png" >
+<img src="" >
