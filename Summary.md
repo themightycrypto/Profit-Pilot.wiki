@@ -20,17 +20,15 @@ STOP, Sell Only Mode:  ETH_sellonly_mode_enabled = true<br />
 <br />
 <br />
 ### Trailer Buttons -Left Side
-<img src="http://www.digitaltradingsoftware.com/wp-content/uploads/2018/07/image-trailer-panel.png" width="300">
-<br />
-New symbol-
+New symbol-<br />
 <strong>Add:</strong> Adds a new coin(symbol) that you want to customize. Coins already in your PT settings are automatically added.<br />
-<br />
 Copy form Defaults-<br />
 <strong>Copy Strategies to COIN:</strong> This button will copy all your buy and sell strategies from DEFAULT_ to the current coin.<br />
 <strong>Copy Triggers to COIN:</strong> This button will copy all your triggers from DEFAULT_ to the current coin.<br />
+<img src="http://www.digitaltradingsoftware.com/wp-content/uploads/2018/07/image-trailer-panel.png" width="300">
 <br />
-
-### Settings Transfers:<br />
+<br />
+### Feeder Settings Transfers:<br />
 <strong>Transfer from Trailer button:</strong> This will transfer and format your PT settings to Feeder automatically, into the Common and Defaults sections of Feeder. <br />
 <br />
 <img src="http://www.digitaltradingsoftware.com/wp-content/uploads/2018/07/image-feeder-panel-1.png" >
