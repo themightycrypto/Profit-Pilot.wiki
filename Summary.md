@@ -1,4 +1,5 @@
 ### Reminder Icons
+If you create separate icons for different coins, then the icons will remind you of your settings.
 <img src="http://www.digitaltradingsoftware.com/wp-content/uploads/2018/07/image-icons-group.png" width ="400">
 
 Triggers Set: User has set triggers set for this coin ETH.<br />
